@@ -130,19 +130,11 @@ p {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    transition: transform 1s ease;
 }
 
 .book-button:hover {
-    animation: rotateButton 1.2s ease;
-}
-
-@keyframes rotateButton {
-    from {
-        transform: rotate(0deg) scale(1);
-    }
-    to {
-        transform: rotate(-10deg) scale(1.2);
-    }
+    transform: rotate(-10deg) scale(1.2);
 }
 
 /* TABLET RESPONSIVENESS */
